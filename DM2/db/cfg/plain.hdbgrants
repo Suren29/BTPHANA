@@ -1,0 +1,28 @@
+{
+	"CC_ACCESS": {
+		"application_user": {
+			"global_roles": [
+				{
+					"roles": [
+						"CCROLE"
+					],
+					"roles_with_admin_option": [
+						"CCROLE"
+					]
+				}
+			]
+		},
+		"object_owner": {
+			"global_roles": [
+				{
+					"roles": [
+						"CCROLE"
+					],
+					"roles_with_admin_option": [
+						"CCROLE"
+					]
+				}
+			]
+		}
+	}
+}

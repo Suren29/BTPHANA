@@ -1,0 +1,2 @@
+SCHEDULER JOB "zdaily"
+  CRON '* * * * * */5 20' ENABLE PROCEDURE "move_source_to_target"
